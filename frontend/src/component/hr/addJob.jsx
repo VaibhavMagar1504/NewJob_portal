@@ -49,7 +49,7 @@ export default function AddJob() {
     };
 
 
-     const error = validateJobData(jobData);
+    const error = validateJobData(jobData);
       if (error) {
       setMsg(error);  // Show validation error
       return;         // Stop submission

@@ -1,5 +1,5 @@
 // Validation for Add Job form
-function validateJobData(data) {
+export function validateJobData(data) {
   const { title, company, opening, location, description, deadline } = data;
 
   if (!title || title.trim().length < 2) {
@@ -29,4 +29,3 @@ function validateJobData(data) {
   return ""; // No errors
 }
 
-module.exports = { validateJobData };
